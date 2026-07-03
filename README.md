@@ -1,2 +1,5 @@
 # Flexibile_Deviations_SSJ
-Repository fore replication of SSJ Expectations Paper
+Repository for replication of https://github.com/s0840389/jamielenneyecon/blob/main/HANK%20Expectations.pdf
+
+
+Coming soon!
